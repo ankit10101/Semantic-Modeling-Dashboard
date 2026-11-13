@@ -1,0 +1,296 @@
+[
+  {
+    "attribute_family": "Ownership & Awareness",
+    "attribute_name": "Current Purchase History",
+    "definition": "Evidence that the respondent has previously purchased from the site or brand.",
+    "audience_use": "Customer lifecycle audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Ownership & Awareness",
+    "attribute_name": "Competitive Purchase History",
+    "definition": "Evidence of recent purchasing with a competing retailer.",
+    "audience_use": "Customer lifecycle audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Ownership & Awareness",
+    "attribute_name": "Category Awareness",
+    "definition": "Degree of category awareness indicated by the selected response.",
+    "audience_use": "Customer lifecycle audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Ownership & Awareness",
+    "attribute_name": "Brand Awareness",
+    "definition": "Degree of brand awareness indicated by the selected response.",
+    "audience_use": "Customer lifecycle audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Purchase Intent",
+    "definition": "Expressed likelihood of purchasing a device or related product.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Purchase Immediacy",
+    "definition": "Degree of purchase immediacy indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "First-Time Buyer Intent",
+    "definition": "Degree of first-time buyer intent indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Device Upgrade Intent",
+    "definition": "Degree of device upgrade intent indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Trial Intent",
+    "definition": "Degree of trial intent indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Repeat Purchase Intent",
+    "definition": "Degree of repeat purchase intent indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Conversion Readiness",
+    "definition": "Readiness to receive a transactional experience.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Intent & Propensity",
+    "attribute_name": "Basket Expansion Potential",
+    "definition": "Degree of basket expansion potential indicated by the selected response.",
+    "audience_use": "Purchase-intent audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Product Discovery Interest",
+    "definition": "Degree of product discovery interest indicated by the selected response.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Research Intensity",
+    "definition": "Degree of research intensity indicated by the selected response.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Information Need",
+    "definition": "Need for additional information before progressing.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Comparison Interest",
+    "definition": "Degree of comparison interest indicated by the selected response.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Decision Confidence",
+    "definition": "Degree of decision confidence indicated by the selected response.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Journey & Information",
+    "attribute_name": "Journey Progression Potential",
+    "definition": "Degree of journey progression potential indicated by the selected response.",
+    "audience_use": "Shopping journey audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Device Affinity",
+    "definition": "Degree of device affinity indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Design & Aesthetics Interest",
+    "definition": "Degree of design & aesthetics interest indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Innovation Affinity",
+    "definition": "Degree of innovation affinity indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Feature & Function Interest",
+    "definition": "Degree of feature & function interest indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Ease-of-Use Affinity",
+    "definition": "Degree of ease-of-use affinity indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Premium Product Affinity",
+    "definition": "Degree of premium product affinity indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Flavour Exploration Interest",
+    "definition": "Degree of flavour exploration interest indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Affinity",
+    "attribute_name": "Exclusivity Affinity",
+    "definition": "Degree of exclusivity affinity indicated by the selected response.",
+    "audience_use": "Preference-based personalization",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Value & Loyalty",
+    "attribute_name": "Price Sensitivity",
+    "definition": "Degree of price sensitivity indicated by the selected response.",
+    "audience_use": "Value and loyalty audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Value & Loyalty",
+    "attribute_name": "Promotion Sensitivity",
+    "definition": "Responsiveness to deals, discounts or offers.",
+    "audience_use": "Value and loyalty audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Value & Loyalty",
+    "attribute_name": "Value-for-Money Orientation",
+    "definition": "Degree of value-for-money orientation indicated by the selected response.",
+    "audience_use": "Value and loyalty audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Value & Loyalty",
+    "attribute_name": "Loyalty Program Interest",
+    "definition": "Degree of loyalty program interest indicated by the selected response.",
+    "audience_use": "Value and loyalty audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Value & Loyalty",
+    "attribute_name": "Loyalty Benefit Orientation",
+    "definition": "Degree of loyalty benefit orientation indicated by the selected response.",
+    "audience_use": "Value and loyalty audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Knowledge Barrier",
+    "definition": "Degree of knowledge barrier indicated by the selected response.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Product Fit Uncertainty",
+    "definition": "Uncertainty about which product is appropriate.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Switching Resistance",
+    "definition": "Degree of switching resistance indicated by the selected response.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Choice Overload",
+    "definition": "Degree of choice overload indicated by the selected response.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Promotion Dependency",
+    "definition": "Degree of promotion dependency indicated by the selected response.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Barriers",
+    "attribute_name": "Support Requirement",
+    "definition": "Degree of support requirement indicated by the selected response.",
+    "audience_use": "Shopping barrier audience",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Activation",
+    "attribute_name": "Transactional Content Readiness",
+    "definition": "Degree of transactional content readiness indicated by the selected response.",
+    "audience_use": "Content and shopping activation",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Activation",
+    "attribute_name": "Educational Content Need",
+    "definition": "Degree of educational content need indicated by the selected response.",
+    "audience_use": "Content and shopping activation",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Activation",
+    "attribute_name": "Comparison Content Need",
+    "definition": "Degree of comparison content need indicated by the selected response.",
+    "audience_use": "Content and shopping activation",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Activation",
+    "attribute_name": "Offer Content Affinity",
+    "definition": "Degree of offer content affinity indicated by the selected response.",
+    "audience_use": "Content and shopping activation",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  },
+  {
+    "attribute_family": "Activation",
+    "attribute_name": "Loyalty Content Affinity",
+    "definition": "Degree of loyalty content affinity indicated by the selected response.",
+    "audience_use": "Content and shopping activation",
+    "score_interpretation": "-1 = strong negative evidence; blank = no evidence; 0 = neutral; +1 = strong positive evidence"
+  }
+]

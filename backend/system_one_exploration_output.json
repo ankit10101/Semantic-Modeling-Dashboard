@@ -1,0 +1,6025 @@
+[
+  {
+    "answer_id": "Q0_A1",
+    "model": "Decision-1",
+    "question": "Have you purchased from us before?",
+    "answer": "Yes",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.9783288970955686,
+        "attribute_name": "Current Purchase History",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9146544934242926,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8220585101923467,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.16483269332739528,
+        "attribute_name": "Brand Awareness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5151050767254132,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7716023370574786,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.8864484777481394,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9210581915720473,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5269624121221546,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.1259570202523399,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.175101130583921,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7762816968158518,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6453465409468795,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9742465293380467,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7512888093178107,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8663768133453331,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8928258982730964,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3896252660982092,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9789191925412659,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9795458147483667,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9596191621464105,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9295412552556189,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9487266938892933,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7681131886631332,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9775729573081171,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7879997790612817,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9767616845762359,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9569320601345237,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9584929996385916,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6654864625028136,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5101830270917191,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8767986572159199,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9627136093537128,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8600963809311346,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9703111583701437,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8536155745298584,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.885151342569424,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.19399917113226758,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9759892814921292,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8915297750154197,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6343109155332116,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.1896449159118984,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.4274450827300431
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Loyalty journey",
+        "confidence": 0.9927568420296305
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.9283444653152828
+      }
+    ]
+  },
+  {
+    "answer_id": "Q0_A2",
+    "model": "Decision-1",
+    "question": "Have you purchased from us before?",
+    "answer": "No",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.9904531536947508,
+        "attribute_name": "Current Purchase History",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8699932745343981,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7635019930078559,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.336633942443282,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7323182249896534,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6507489562583004,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.8024312112925934,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8753796324456798,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2393296412628435,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.6777304959845528,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.14849902345266142,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5076559561302143,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5600295012396033,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9673667544809289,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7251092015379216,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7812046886981227,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8718919478788442,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.14283492632755365,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9685178045667305,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9769844275655307,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8994065207408277,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8798260182762184,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9305348150794761,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7961564668297386,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9369333106010429,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5930486334798319,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.97319828907907,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.964432440578798,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9528700777112858,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.46273459621153357,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3863254452161051,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8154432232990939,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9431473888445328,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8476800110397933,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9579891030193733,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.762908773750311,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8210677316751678,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1489382290431568,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9630010065079537,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8564719134019008,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.557276131816222,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.18992234388218213,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": -1.0
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9801508545203415
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.9348429056562478
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.8964733875699693
+      }
+    ]
+  },
+  {
+    "answer_id": "Q0_A3",
+    "model": "Decision-1",
+    "question": "Have you purchased from us before?",
+    "answer": "I usually shop with another retailer",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.23703481230274315,
+        "attribute_name": "Current Purchase History",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5186284199803998,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5695653047123235,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.2650126127496285,
+        "attribute_name": "Brand Awareness",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.35444630855331966,
+        "attribute_name": "Purchase Intent",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5232904583987047,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.14265042740711328,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8977820880115157,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.302411887517713,
+        "attribute_name": "Trial Intent",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.36453638318626463,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.3340291517189092,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.30216917739874366,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "no_evidence",
+        "confidence": 0.41621842702167,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8418543673369407,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.566089663660738,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2456593691497095,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6934932502581692,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.2639080772276922,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9486700231186708,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9386112469543133,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8425359285073255,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.774139296734313,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8607348242717983,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7728118129304717,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9498187736479379,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.4492144472975219,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.892152173494947,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9332510192287297,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8833050852720952,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.2350078348779284,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.29901139229726525,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6936719478804668,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9309899157962245,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.15036640786136,
+        "attribute_name": "Switching Resistance",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8286187067224259,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.676468406530162,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.37952414182417776,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.3094077886943153,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9506519189659244,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2850476083541514,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.33866328760576203,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.4500835687196447,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": -0.5
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.7462098382544575
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.8653207382582739
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.7984918823936291
+      }
+    ]
+  },
+  {
+    "answer_id": "Q2_A1",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I want to buy a new product",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9402213372603945,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9890474967423408,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.37492384914889637,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9169248909316189,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.3373112191162998,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2583590144058867,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5008678844056039,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.37475363041906223,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.14562864894115077,
+        "attribute_name": "Trial Intent",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.49370831022681766,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.3285286287983235,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.35077438638664865,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2244441453687206,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8393738154962459,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.45912574670870954,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6957637607600335,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4259349575517496,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2717988033978287,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9034426907854558,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8185350025720298,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.340790260993964,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5875289010995323,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9086471025286791,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8603855224631438,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9193399994119024,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8257086754970087,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9565392880240028,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9617142944314975,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9244057841295827,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9590152578841283,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9254176576700881,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8064546086955163,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9225477528350017,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8622736690507762,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9052329471148037,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8566560886480327,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.821673089765943,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.32596886894178767,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8405898413666991,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6196690322525575,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.36832019644538533,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8379289825168321,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Decision",
+        "confidence": 0.9858064147687475
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.5759986035261344
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.9702275085968273
+      }
+    ]
+  },
+  {
+    "answer_id": "Q2_A2",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I'd like to learn about rewards and loyalty",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9512110272155938,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9920563554064064,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3187699561888768,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8356092503935463,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7847745938896572,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8341351736834041,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.751914438669872,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9543168607511537,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.750422373048073,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.3299981631799859,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3273261898957719,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8953300730293533,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.1507122785844528,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.47330720160830153,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.4210534286969123,
+        "attribute_name": "Information Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8338748091663906,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7386289177431546,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.24627171545148632,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9547261384026251,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9604075295803498,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.804189217298795,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3338379973118148,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9248002483686333,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.826677792332203,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9062080153880608,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7311909685960313,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8756696420927389,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.18972743914638615,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3586441562066023,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.7258053096814429,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.5379275912074443,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.44008529077456604,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.946536150837529,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8560692791788773,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9211837468412172,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.27407449142510343,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9215174814301244,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1422624095639106,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2336685759397622,
+        "attribute_name": "Educational Content Need",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8108124646004958,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.201521944551306,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.32836378354755497,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9907917101334394
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explain / educate",
+        "confidence": 0.7772760338019766
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.3883012391555153
+      }
+    ]
+  },
+  {
+    "answer_id": "Q2_A3",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I'd like to see the latest deals and offers",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9695007356048065,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.972669076210498,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.47834672481243956,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9146968283007479,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2828583298693601,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6612650584887096,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7998850503660712,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.805283533363033,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.660020006461687,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8106350936992492,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2565111244659677,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5744508249138753,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.34681871754955806,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6761962315671103,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3655882076382125,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2411490631670826,
+        "attribute_name": "Comparison Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7116499419884796,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5518127554851174,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9263788059155448,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8922158797123656,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5304363106402493,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.25476200697446855,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8909156503951837,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6986317164593268,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8515124538136243,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5494320470748184,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5811624930809187,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.3832876914110677,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.6173327263043316,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2768155890701307,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.30306955116224693,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7872456427543584,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.959931607880254,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8834195469092825,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.800384799453594,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5056803508618413,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.855399091750093,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.23753715826830404,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8708528909202106,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.20192840473032733,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.28456191216779,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.552006941302168,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Consideration",
+        "confidence": 0.30606773978877166
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Show offer",
+        "confidence": 0.9856350358650525
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.5802399988338489
+      }
+    ]
+  },
+  {
+    "answer_id": "Q3_A1",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I'd like to learn about our products",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9160286039085608,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9927983124459122,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3629944172003088,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.41188394880623846,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.3398502612274886,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4700737887954025,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5521719602769581,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7323639912665593,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.3110923684733966,
+        "attribute_name": "Trial Intent",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9316120903518704,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.1913598366081228,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8845231735760607,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.4653648947978202,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.28615403433186326,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.2791397041060873,
+        "attribute_name": "Information Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5712777187317017,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5865662526967736,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2854324953581645,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9106537342210217,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8545752192828063,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7001260480364974,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.39047764936524676,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9091567751961017,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8579023046895021,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7343283865819253,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8162066286155528,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.965119376956696,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9659128711361947,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9433911441163843,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9251010390872134,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8456724844234551,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.25856867177890536,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7385453062740045,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9213765005868615,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8920130550826845,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8358169260055105,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.713314245639896,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.16295322692887057,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3533375785756632,
+        "attribute_name": "Educational Content Need",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.666490039366596,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.28362098313861356,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5713307580719355,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9972120697359861
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.8953384798842643
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.5071833719447874
+      }
+    ]
+  },
+  {
+    "answer_id": "Q3_A2",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I'd like to see the latest deals and offers",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9612051546119889,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9774666452341374,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4954598654763694,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9152256210191594,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.31488853168726527,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6488269778034272,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8008932690158866,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8454617109848876,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6537049719060959,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.807529100912346,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2525675577057847,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5749472742484192,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3041478951375624,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7314550642941612,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.42148972699892034,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.27935373227193505,
+        "attribute_name": "Comparison Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6841371707245631,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5602385054048615,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9186651709933327,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8948578001658513,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5823844055084171,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2682595205454163,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9040020949581576,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6535680464743795,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8804571740689072,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.49105042267408044,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5813630189630169,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.44465669838346994,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5826986572732867,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2689864149938569,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.30088985924355505,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8482508058788901,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9597249730496848,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8983936953075838,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7983194124842803,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.5367955700178744,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8388964106079774,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.22253977215801393,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8658496159803583,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.22006087231377938,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.28139241645643076,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5875599906785034,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Consideration",
+        "confidence": 0.25456659141118565
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Show offer",
+        "confidence": 0.9837482680309251
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.5531521780093545
+      }
+    ]
+  },
+  {
+    "answer_id": "Q3_A3",
+    "model": "Decision-1",
+    "question": "What are you shopping for today?",
+    "answer": "I want to explore exclusive product collections",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9420924385049229,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9734348334407765,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.29657007590201245,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6405097818219291,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2821978404419967,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6655643403450414,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7330257936867832,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8743564685494037,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3064805200474178,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8872438190790609,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2614727858311608,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.24308395774445327,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.48371903479173056,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2923756146031981,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4849366950343199,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5220676564600679,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3839292811638366,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3119417282881049,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8644852021012578,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.23202973823821427,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3581126480018837,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.15672144551847453,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.857497732222658,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3674045295993731,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5120921805024962,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.4912483180993352,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6432370043872938,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8156791497093894,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3910409714832853,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.29946461365544397,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.24788983149906724,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6609580579415877,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8351669831801998,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7881796773311694,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5601464994101122,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5670046756885995,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8088254522413484,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.16610060297776133,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7863800106793413,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5611101892325076,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.26452223417564,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.30864840538493876,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.8253357446809941
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.9967035829391339
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.7034954745658459
+      }
+    ]
+  },
+  {
+    "answer_id": "Q4_A1",
+    "model": "Decision-1",
+    "question": "What would you like to learn first?",
+    "answer": "I want to see different product designs.",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9864183753266644,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.994349326205624,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5173373992217069,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9381007604334124,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8310251512268635,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8891173887732678,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7896264267572219,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.823869608640064,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.44449276366872,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9685291370681353,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7391444281629407,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8530590840975416,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.3550567326904517,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7708324000745117,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1528619574680158,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.34631969867931844,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8086837238851552,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6398891088565036,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9062219296090395,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.45108644635489015,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.24805761595702128,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3165244992421276,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9338250577350777,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8730554001447189,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8728731528810584,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9367114223030857,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9859936591004431,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9903657546060608,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9670477959143184,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9836720221686382,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9271512578879144,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6700346466024585,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.787284199755,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9254464721679957,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7793552114002904,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9646601333136496,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9305393230236899,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6953052064149977,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.24883074538927497,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5158549932592128,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.41541912400091735,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.877392672195037,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Consideration",
+        "confidence": 0.47637514410199633
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.9796193166709198
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.4860413289277017
+      }
+    ]
+  },
+  {
+    "answer_id": "Q4_A2",
+    "model": "Decision-1",
+    "question": "What would you like to learn first?",
+    "answer": "I want to compare different products",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9657365688665919,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9629199414918774,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.32614207590910194,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8396924199357942,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.35831804229132025,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6857909409550944,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.46339129211991914,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.22048656012809154,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4114960506502993,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8838613012190171,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2862202901350555,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6018275936241717,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.34848017459157643,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2797106958213323,
+        "attribute_name": "Research Intensity",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2204635788429911,
+        "attribute_name": "Information Need",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.7963038085475562,
+        "attribute_name": "Comparison Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.685153492066212,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.533025707008286,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9378251508582769,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7157309584105165,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7934441667717645,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.20431212798173481,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8816703675757276,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6514785385140626,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.357636617606664,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7739914821612841,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8635587049065576,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9589427563947351,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2510887450848239,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9623772832669517,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8415786363811999,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6443231903230708,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.40781705762401166,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7558341922684639,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.29953369900227966,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9168593916504828,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.914519731390921,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.13725257606276406,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.27713068489776016,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.8191631130440573,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4264116799703354,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8705422578728174,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Consideration",
+        "confidence": 0.9993310203567529
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Compare products",
+        "confidence": 0.9991483516183359
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.3347156839013452
+      }
+    ]
+  },
+  {
+    "answer_id": "Q4_A3",
+    "model": "Decision-1",
+    "question": "What would you like to learn first?",
+    "answer": "Show me how our products work",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9735564404826503,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9952875549779144,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5658087919507019,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.700991550409157,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7140745464026433,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7137180965427283,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.23690901870493264,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8398446436709316,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.15084480398635206,
+        "attribute_name": "Trial Intent",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9630487063064428,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "moderately_contrary",
+        "confidence": 0.1775705608882165,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": -0.5
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8969391928538912,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.3646106689014556,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7272520238067945,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2234941035121567,
+        "attribute_name": "Information Need",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8510708594963806,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8304779807680482,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4862047699486113,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8639893502666668,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8417999018624298,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6289863429808145,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.38018720118279475,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.19149706898856708,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8278814804586521,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8843259880348232,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9248662685479536,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9834144212454053,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9870903560198424,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9523198136614073,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9824127037599547,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8426242361236302,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3165265289020265,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8496356820096003,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8420605721295656,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8713032417846307,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8608286689193052,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5705179034477441,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.36365141698741926,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.27774621008654576,
+        "attribute_name": "Educational Content Need",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8765215343365595,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.36626800029953543,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7560928054588366,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9850019247184583
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explain / educate",
+        "confidence": 0.9627323778735232
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "highly_specific",
+        "confidence": 0.10264499386080983
+      }
+    ]
+  },
+  {
+    "answer_id": "Q5_A1",
+    "model": "Decision-1",
+    "question": "What would you like to learn about?",
+    "answer": "Tell me about new customer discounts",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2804341556766159,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9908508577944198,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4325697282145383,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8686445036942799,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.32216705609184904,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7949172083721522,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.36249999716279935,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.940800147650799,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7304959688622163,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8089533833728562,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.21051181593818566,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.45835073651721764,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "no_evidence",
+        "confidence": 0.14852577187757948,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.877974978992041,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.30647341348035567,
+        "attribute_name": "Information Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8112530053614857,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7476440402313299,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7018226860256406,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9655835476673046,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9692745153622416,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6528215087312383,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.34702090469222013,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9226382089937807,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7264417864170647,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8495086544953373,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8294910143205547,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.4004646134761789,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.5194503113234576,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.3431981002774928,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1939488062994067,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2059872973592332,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.731091979320247,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9795605282459137,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9185510595582943,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9028588286966799,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.3300112854470602,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8952810554948011,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.20547036845886935,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2558722606207974,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8706399498840215,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.18463430196346675,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3825214858928714,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9459212488785875
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Show offer",
+        "confidence": 0.9915883181254262
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "highly_specific",
+        "confidence": 0.689683502189196
+      }
+    ]
+  },
+  {
+    "answer_id": "Q5_A2",
+    "model": "Decision-1",
+    "question": "What would you like to learn about?",
+    "answer": "I'd like to learn about rewards and loyalty",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.968753536105948,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9915175823147043,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2812352617335752,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8507436091334214,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9402066730698349,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9421116568155209,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7699153261044637,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9774296119276463,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7399038294805607,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.3240264990125812,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6006315989438406,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.625376322776369,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.15830288224968145,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8813260374634522,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.19441908023804583,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8235099381737891,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7984719429426195,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2515835722126693,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9671123038671026,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9532138390481868,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8356012767669034,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3060682345666419,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9446006469275946,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7118781520405678,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8703755986272217,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6419228441064062,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8517069463880387,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2871438976465572,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.24875771149192571,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.6751219834368745,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.6093522071472547,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7183760071601397,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9747966570402257,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7538821209017996,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8597919688632385,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2457497636767257,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9230093070216571,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.22080874220661503,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.27111066860187844,
+        "attribute_name": "Educational Content Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.858272605229695,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.1320312855676484,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.48129149526280696,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9850530710478376
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explain / educate",
+        "confidence": 0.9264795513269826
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.6043713207925581
+      }
+    ]
+  },
+  {
+    "answer_id": "Q6_A1",
+    "model": "Decision-1",
+    "question": "What would you like to learn about?",
+    "answer": "I want to explore exclusive product collections",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.952792140723348,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9756417714066442,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.15710481311815622,
+        "attribute_name": "Category Awareness",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6194757608958372,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.2518291833467125,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7595276959724458,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6916219128453194,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8997910567158,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.626741081254417,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7926225708948872,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3468197695141682,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2582440379330545,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.5477502758784976,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6756141148484143,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1822332779998876,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7777123095045383,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7029612131243285,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.569350729717374,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8840147667803053,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3445439109597952,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5517497085389085,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.30155393902501326,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9269276103609843,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.45954887311759823,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7616764329572153,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "substantially_supporting",
+        "confidence": 0.4675484805122093,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": 0.75
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7463704924400849,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7690372125743625,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2533377126682715,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5443042554289101,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2487067993157036,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7741959251993284,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9433246458858134,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8751534797478426,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6823757056375785,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6515856937022453,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8725668507074921,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.13054448908926788,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.4015224658548681,
+        "attribute_name": "Educational Content Need",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7564141287823638,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.17365018453839387,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2616831915442157,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9325009699285054
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.9963945881302092
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.40201322177402654
+      }
+    ]
+  },
+  {
+    "answer_id": "Q6_A2",
+    "model": "Decision-1",
+    "question": "What would you like to learn about?",
+    "answer": "I'd like to learn about our products",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9605817678574655,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9941247949436269,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2983739790003305,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.563272231056823,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5915163171255767,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8523282276119054,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6958509655443357,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6671742183299079,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.48036651681962134,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9081725991764187,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5883962858138655,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8406146593691963,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.6675752362260026,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8329320920955363,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.23301175984208658,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.748703108448648,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7570574450769756,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6275426386640278,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.911440147269238,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.871844891277199,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7983388498293978,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "explicitly_neutral",
+        "confidence": 0.18460894628646873,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": 0.0
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9165553000605817,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6791026949504019,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8732683579464453,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7217873142129307,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9737612900859423,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9711794935445843,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9363190474847478,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9481507521343673,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7927067226239757,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6485352943859187,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9316423046394617,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.901548097117892,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8985507895462226,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6069442013961548,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8302852501901411,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3407107777987194,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.1680372543749598,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8466458672354028,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.18194221471229532,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.4479992690029085,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9918678473393228
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.7929228462765252
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.3985919846885747
+      }
+    ]
+  },
+  {
+    "answer_id": "Q6_A3",
+    "model": "Decision-1",
+    "question": "What would you like to learn about?",
+    "answer": "I'd like to see the latest deals and offers",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9700865072169947,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.975605003269414,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5346915969335941,
+        "attribute_name": "Category Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8790306337595309,
+        "attribute_name": "Brand Awareness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.39545491010198774,
+        "attribute_name": "Purchase Intent",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6550787866600424,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "no_evidence",
+        "confidence": 0.823734107239867,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6778955744206415,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.78807084749124,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.698502684243429,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.2556840009006495,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5477342491796167,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.1784758370061678,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7139173539101827,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.20806682377820085,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6474917403811461,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.855458524592766,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.810850051965612,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.911377932013163,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9540855584709406,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8610645488115102,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5349567044502088,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9336837046480563,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7672430704821412,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8505641637189062,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7535585421937605,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.4042931976449926,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.613316020242261,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.46393740062133726,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.26445053304538946,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.3490269463927679,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "no_evidence",
+        "confidence": 0.808273774903339,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9809633656353633,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9226788127572101,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8742525752151613,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "weakly_supporting",
+        "confidence": 0.30028570074121386,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": 0.25
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9133197226408423,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.19802081025539417,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.29831770033490473,
+        "attribute_name": "Educational Content Need",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6951567332498924,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.5293493460242,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6266567280861538,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.7259298663979095
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Show offer",
+        "confidence": 0.9946462995561614
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "somewhat_specific",
+        "confidence": 0.5930772990333142
+      }
+    ]
+  },
+  {
+    "answer_id": "Q7_A1",
+    "model": "Decision-1",
+    "question": "Do you know about our products?",
+    "answer": "Yes",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9205861357291591,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9882005214140884,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2044617384583841,
+        "attribute_name": "Category Awareness",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.28468775948750724,
+        "attribute_name": "Brand Awareness",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9478509102749277,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9478568104211317,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.3864722140018182,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9471773565526233,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8757884128080131,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9674410575242178,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3821146172606941,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9684059326988602,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2701475950886254,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9721021484828465,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3180885798705668,
+        "attribute_name": "Information Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8118610753209382,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.42362213172893565,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.839275388562961,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9624784012585673,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9577964593024298,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9410846985457554,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.62101128319985,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9659424539337943,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8610780656003484,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9651642402896283,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9043659454949091,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9931800701057534,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9900861920959757,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9870584122848088,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9526901606471889,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9453025793274504,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.24373834586787424,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8255154064827762,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9675949414447786,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9698529291090152,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9583379973387677,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8877456262714052,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "no_evidence",
+        "confidence": 0.3603774651036662,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9317514036732482,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9305751173893589,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "no_evidence",
+        "confidence": 0.2684501990081664,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5850217209549721,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9869814599119864
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.8904244141848547
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.9874681235646892
+      }
+    ]
+  },
+  {
+    "answer_id": "Q7_A2",
+    "model": "Decision-1",
+    "question": "Do you know about our products?",
+    "answer": "No",
+    "choices": [
+      {
+        "field": "attribute_00",
+        "selected_choice": "no_evidence",
+        "confidence": 0.39012456634625853,
+        "attribute_name": "Current Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_01",
+        "selected_choice": "no_evidence",
+        "confidence": 0.975739326088124,
+        "attribute_name": "Competitive Purchase History",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_02",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.7461914028170815,
+        "attribute_name": "Category Awareness",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_03",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.8402447538645332,
+        "attribute_name": "Brand Awareness",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_04",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8649660576806926,
+        "attribute_name": "Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_05",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8659294540355186,
+        "attribute_name": "Purchase Immediacy",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_06",
+        "selected_choice": "moderately_supporting",
+        "confidence": 0.2233647934560585,
+        "attribute_name": "First-Time Buyer Intent",
+        "signed_score": 0.5
+      },
+      {
+        "field": "attribute_07",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8964240710702646,
+        "attribute_name": "Device Upgrade Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_08",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6663089875808782,
+        "attribute_name": "Trial Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_09",
+        "selected_choice": "no_evidence",
+        "confidence": 0.790133265880012,
+        "attribute_name": "Repeat Purchase Intent",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_10",
+        "selected_choice": "weakly_contrary",
+        "confidence": 0.24007508919766174,
+        "attribute_name": "Conversion Readiness",
+        "signed_score": -0.25
+      },
+      {
+        "field": "attribute_11",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9150027108222072,
+        "attribute_name": "Basket Expansion Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_12",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.4257702639530501,
+        "attribute_name": "Product Discovery Interest",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_13",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9346978073784764,
+        "attribute_name": "Research Intensity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_14",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.38200471669828573,
+        "attribute_name": "Information Need",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_15",
+        "selected_choice": "no_evidence",
+        "confidence": 0.6405142596779191,
+        "attribute_name": "Comparison Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_16",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5771310388564035,
+        "attribute_name": "Decision Confidence",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_17",
+        "selected_choice": "no_evidence",
+        "confidence": 0.708509541130934,
+        "attribute_name": "Journey Progression Potential",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_18",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9374628707490628,
+        "attribute_name": "Device Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_19",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9312005863313337,
+        "attribute_name": "Design & Aesthetics Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_20",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9160511632621788,
+        "attribute_name": "Innovation Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_21",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5833823727916309,
+        "attribute_name": "Feature & Function Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_22",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9491628162317924,
+        "attribute_name": "Ease-of-Use Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_23",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7490745717225533,
+        "attribute_name": "Premium Product Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_24",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9054934758756945,
+        "attribute_name": "Flavour Exploration Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_25",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8205264097064282,
+        "attribute_name": "Exclusivity Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_26",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9875338446341048,
+        "attribute_name": "Price Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_27",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9777077609041657,
+        "attribute_name": "Promotion Sensitivity",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_28",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9834850811108908,
+        "attribute_name": "Value-for-Money Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_29",
+        "selected_choice": "no_evidence",
+        "confidence": 0.7769167221576141,
+        "attribute_name": "Loyalty Program Interest",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_30",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8861077494964555,
+        "attribute_name": "Loyalty Benefit Orientation",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_31",
+        "selected_choice": "strongly_supporting",
+        "confidence": 0.539828751491291,
+        "attribute_name": "Knowledge Barrier",
+        "signed_score": 1.0
+      },
+      {
+        "field": "attribute_32",
+        "selected_choice": "no_evidence",
+        "confidence": 0.5517541764484633,
+        "attribute_name": "Product Fit Uncertainty",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_33",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8817045560853128,
+        "attribute_name": "Switching Resistance",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_34",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9506364722658847,
+        "attribute_name": "Choice Overload",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_35",
+        "selected_choice": "no_evidence",
+        "confidence": 0.9229180537256547,
+        "attribute_name": "Promotion Dependency",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_36",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8158600542874637,
+        "attribute_name": "Support Requirement",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_37",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.3774800982702751,
+        "attribute_name": "Transactional Content Readiness",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_38",
+        "selected_choice": "no_evidence",
+        "confidence": 0.8118198522793985,
+        "attribute_name": "Educational Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_39",
+        "selected_choice": "no_evidence",
+        "confidence": 0.879357425453787,
+        "attribute_name": "Comparison Content Need",
+        "signed_score": null
+      },
+      {
+        "field": "attribute_40",
+        "selected_choice": "strongly_contrary",
+        "confidence": 0.550266963870334,
+        "attribute_name": "Offer Content Affinity",
+        "signed_score": -1.0
+      },
+      {
+        "field": "attribute_41",
+        "selected_choice": "no_evidence",
+        "confidence": 0.35527034423370524,
+        "attribute_name": "Loyalty Content Affinity",
+        "signed_score": null
+      },
+      {
+        "field": "journey_stage",
+        "selected_choice": "Awareness",
+        "confidence": 0.9985442648966669
+      },
+      {
+        "field": "next_best_action",
+        "selected_choice": "Explore content",
+        "confidence": 0.7294947422043885
+      },
+      {
+        "field": "specificity",
+        "selected_choice": "generic",
+        "confidence": 0.9712925041766014
+      }
+    ]
+  }
+]
