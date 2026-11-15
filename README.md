@@ -154,7 +154,15 @@ The API reads `backend\.env`. `AZURE_AI_PROJECT_ENDPOINT` and `AZURE_AI_MODEL` c
 
 Open http://localhost:3000. After uploading a CSV or selecting the included sample data (up to 250 answer rows), choose **Generate scores and continue**. The question-answer dataset is sent to the configured Foundry chat model to generate a 30–40-attribute taxonomy. Each answer is then evaluated by Microsoft Decision-1 using a choice question for every attribute; the selected evidence level becomes a signed score from -1 to +1. Confidence, specificity, journey stage, next-best action, and attribute rationales are returned with the scores. Attributes without direct evidence remain blank rather than being treated as zero.
 
-For local development, the API binds to loopback and allows only the local dashboard origins by default. Do not expose it publicly without adding real authentication and appropriate network protections; the dashboard's demo sign-in is client-side only.
+## Azure App Service deployment
+
+The deployment uses two public Linux Web Apps on a shared Basic B1 App Service plan: a Node.js 24 Next.js server and a Python 3.13 FastAPI API. Build the frontend package locally with `NEXT_PUBLIC_SEMANTIC_SCORING_API_URL` set to the API's HTTPS hostname; App Service skips its build step for the frontend because the Next.js build is resource-intensive on B1. Package frontend production dependencies for Linux x64 rather than copying Windows-generated `node_modules`; the App Service startup command invokes Next's JavaScript entry point directly with Node. The backend ZIP includes a root-level `requirements.txt` and uses App Service's build automation to install Python dependencies. Do not include either local `.env` file in a deployment package.
+
+Infrastructure is defined in `infra/main.bicep` and `infra/appservice.bicep`. In App Service, the API uses a user-assigned managed identity for Foundry and Decision-1 model access; locally, `DefaultAzureCredential` uses the signed-in developer identity. The deployment keeps the existing demo sign-in and does not enable App Service Authentication or add identity-provider sign-in. The public API remains unauthenticated; CORS and the dummy sign-in are not security controls.
+
+[Follow the step-by-step Azure App Service deployment guide](docs/azure-app-service-deployment.md) to provision the services, configure model access, package both apps, deploy, and verify the endpoints.
+
+For local development, the API binds to loopback and allows only the local dashboard origins by default. The requested public App Service deployment has no real authentication, so do not use it for sensitive data or production access. The dashboard's demo sign-in is client-side only, and CORS is not authentication.
 
 ## Quality and security checks
 

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Semantic Dashboard Azure Architecture</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #172b4d;
+        background: #f3f7fc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 28px;
+      }
+
+      main {
+        width: min(1540px, 100%);
+        margin: 0 auto;
+      }
+
+      header {
+        margin-bottom: 20px;
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: #1769aa;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.7rem, 3vw, 2.45rem);
+        line-height: 1.15;
+      }
+
+      .subtitle {
+        margin: 10px 0 0;
+        color: #52657e;
+        line-height: 1.55;
+      }
+
+      .notice {
+        margin: 18px 0;
+        padding: 14px 18px;
+        border: 1px solid #e8a63b;
+        border-left: 5px solid #c77700;
+        border-radius: 10px;
+        background: #fff7e7;
+        color: #563400;
+        line-height: 1.5;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 16px 0 20px;
+      }
+
+      .links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 42px;
+        padding: 9px 14px;
+        border: 1px solid #1769aa;
+        border-radius: 8px;
+        background: #fff;
+        color: #075a9c;
+        font-weight: 650;
+        text-decoration: none;
+      }
+
+      .links a:hover {
+        background: #eaf4ff;
+      }
+
+      .links a:focus-visible {
+        outline: 3px solid #f0a000;
+        outline-offset: 3px;
+      }
+
+      figure {
+        margin: 0;
+        overflow-x: auto;
+        border: 1px solid #d6e0ec;
+        border-radius: 16px;
+        background: #fff;
+        box-shadow: 0 10px 28px rgb(34 62 92 / 8%);
+      }
+
+      svg {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+      }
+
+      figcaption {
+        padding: 12px 18px 16px;
+        border-top: 1px solid #e5ebf2;
+        color: #52657e;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+        margin: 16px 2px 0;
+        color: #52657e;
+        font-size: 0.9rem;
+      }
+
+      .legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .solid-key,
+      .dashed-key {
+        width: 30px;
+        height: 0;
+        border-top: 2px solid #1769aa;
+      }
+
+      .dashed-key {
+        border-top-style: dashed;
+        border-color: #7589a3;
+      }
+
+      @media (max-width: 680px) {
+        body {
+          padding: 18px 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Azure App Service deployment · East US 2</p>
+        <h1>Semantic Model Dashboard</h1>
+        <p class="subtitle">Two public Linux Web Apps share a Basic B1 App Service plan. The scoring API uses a managed identity for model calls.</p>
+      </header>
+
+      <aside class="notice" role="note">
+        <strong>Public and unauthenticated:</strong> App Service Authentication is disabled. The dashboard's demo sign-in is client-side only; CORS does not protect the API.
+      </aside>
+
+      <nav class="links" aria-label="Deployed application links">
+        <a href="https://azwebsiofbpd6bmglg1.azurewebsites.net" target="_blank" rel="noopener noreferrer">Open dashboard</a>
+        <a href="https://azwebsiofbpd6bmglg2.azurewebsites.net/health" target="_blank" rel="noopener noreferrer">Check API health</a>
+      </nav>
+
+      <figure>
+        <svg viewBox="0 0 1000 1180" role="img" aria-labelledby="diagram-title diagram-description" xmlns="http://www.w3.org/2000/svg">
+          <title id="diagram-title">Azure deployment architecture for the Semantic Model Dashboard</title>
+          <desc id="diagram-description">A browser reaches a public Next.js frontend, which calls a public FastAPI scoring API. The API calls Azure AI Foundry and Decision-1 using a user-assigned managed identity. Both Web Apps send telemetry and diagnostics to Application Insights and Log Analytics. App Service Authentication is disabled.</desc>
+          <defs>
+            <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#1769aa"/>
+            </marker>
+            <marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#7589a3"/>
+            </marker>
+            <style>
+              .outer { fill: #f8fbff; stroke: #9ab8d5; stroke-width: 2; stroke-dasharray: 8 6; }
+              .plan { fill: #edf5ff; stroke: #3c83bd; stroke-width: 2; }
+              .node { fill: #fff; stroke: #8ca4bd; stroke-width: 1.6; }
+              .node-blue { fill: #f5faff; stroke: #287db8; stroke-width: 2; }
+              .node-purple { fill: #f8f5ff; stroke: #7862aa; stroke-width: 1.8; }
+              .node-green { fill: #f1faf5; stroke: #538b68; stroke-width: 1.8; }
+              .node-amber { fill: #fff8eb; stroke: #c58a27; stroke-width: 1.8; }
+              .line { fill: none; stroke: #1769aa; stroke-width: 2.6; marker-end: url(#arrow-blue); }
+              .assignment { fill: none; stroke: #7589a3; stroke-width: 2; stroke-dasharray: 7 6; }
+              .diagnostic-flow { fill: none; stroke: #7589a3; stroke-width: 2; stroke-dasharray: 7 6; marker-end: url(#arrow-gray); }
+              .flow-label { fill: #39536f; font: 600 15px "Segoe UI", Arial, sans-serif; }
+              .group-label { fill: #24577f; font: 700 16px "Segoe UI", Arial, sans-serif; letter-spacing: .03em; }
+              .node-title { fill: #173a5e; font: 700 20px "Segoe UI", Arial, sans-serif; }
+              .node-subtitle { fill: #3d5874; font: 600 15px "Segoe UI", Arial, sans-serif; }
+              .node-detail { fill: #5a6f85; font: 14px "Segoe UI", Arial, sans-serif; }
+              .tiny { fill: #52657e; font: 13px "Segoe UI", Arial, sans-serif; }
+            </style>
+          </defs>
+
+          <rect x="40" y="220" width="880" height="670" rx="18" class="outer"/>
+          <text x="650" y="242" class="group-label">RESOURCE GROUP · EAST US 2</text>
+
+          <rect x="60" y="255" width="840" height="275" rx="16" class="plan"/>
+          <text x="575" y="280" class="group-label">SHARED APP SERVICE PLAN · B1 LINUX</text>
+
+          <rect x="350" y="65" width="300" height="110" rx="14" class="node-amber"/>
+          <text x="375" y="101" class="node-title">Browser</text>
+          <text x="375" y="128" class="node-subtitle">Public user</text>
+          <text x="375" y="153" class="node-detail">Demo sign-in is client-side only</text>
+
+          <rect x="90" y="300" width="350" height="190" rx="14" class="node-blue"/>
+          <text x="112" y="332" class="node-subtitle">FRONTEND WEB APP</text>
+          <text x="112" y="361" class="node-title">Next.js dashboard</text>
+          <text x="112" y="389" class="node-detail">Node.js 24 · Linux · HTTPS only</text>
+          <text x="112" y="417" class="node-detail">azwebsiofbpd6bmglg1</text>
+          <text x="112" y="445" class="tiny">azwebsiofbpd6bmglg1.azurewebsites.net</text>
+
+          <rect x="530" y="300" width="350" height="190" rx="14" class="node-blue"/>
+          <text x="552" y="332" class="node-subtitle">SCORING API WEB APP</text>
+          <text x="552" y="361" class="node-title">FastAPI scoring API</text>
+          <text x="552" y="389" class="node-detail">Python 3.13 · Linux · HTTPS only</text>
+          <text x="552" y="417" class="node-detail">azwebsiofbpd6bmglg2</text>
+          <text x="552" y="445" class="tiny">azwebsiofbpd6bmglg2.azurewebsites.net</text>
+
+          <path d="M 500 175 V 205 H 265 V 300" class="line"/>
+          <text x="430" y="198" class="flow-label">HTTPS</text>
+          <path d="M 440 395 H 530" class="line"/>
+          <text x="450" y="375" class="flow-label">HTTPS JSON</text>
+
+          <rect x="330" y="550" width="440" height="90" rx="14" class="node-green"/>
+          <text x="352" y="584" class="node-subtitle">USER-ASSIGNED MANAGED IDENTITY</text>
+          <text x="352" y="612" class="node-detail">Assigned to both apps; API uses it for model access only</text>
+          <path d="M 265 490 V 520 H 465 V 550" class="assignment"/>
+          <path d="M 705 490 V 550" class="assignment"/>
+
+          <rect x="60" y="690" width="840" height="175" rx="16" class="node"/>
+          <text x="85" y="721" class="group-label">OBSERVABILITY</text>
+          <text x="85" y="745" class="node-detail">Application telemetry and App Service diagnostic logs/metrics</text>
+
+          <rect x="90" y="765" width="330" height="80" rx="12" class="node-blue"/>
+          <text x="110" y="798" class="node-title">Application Insights</text>
+          <text x="110" y="825" class="node-detail">Telemetry from both apps</text>
+
+          <rect x="540" y="765" width="330" height="80" rx="12" class="node-green"/>
+          <text x="560" y="798" class="node-title">Log Analytics</text>
+          <text x="560" y="825" class="node-detail">Workspace for telemetry and diagnostics</text>
+
+          <path d="M 420 805 H 540" class="line"/>
+          <text x="430" y="788" class="tiny">Workspace-based</text>
+          <path d="M 65 530 V 690" class="diagnostic-flow"/>
+          <text x="82" y="630" class="flow-label">Telemetry + diagnostics</text>
+
+          <text x="90" y="915" class="group-label">EXTERNAL MODEL SERVICES · API CALLS USE HTTPS + MANAGED IDENTITY</text>
+
+          <rect x="90" y="970" width="350" height="145" rx="14" class="node-purple"/>
+          <text x="112" y="1005" class="node-subtitle">MODEL SERVICE</text>
+          <text x="112" y="1037" class="node-title">Azure AI Foundry</text>
+          <text x="112" y="1065" class="node-detail">Taxonomy and audience rules</text>
+          <text x="112" y="1092" class="tiny">Chat model</text>
+
+          <rect x="550" y="970" width="350" height="145" rx="14" class="node-purple"/>
+          <text x="572" y="1005" class="node-subtitle">MODEL SERVICE</text>
+          <text x="572" y="1037" class="node-title">Decision-1</text>
+          <text x="572" y="1065" class="node-detail">Microsoft System One scoring</text>
+          <text x="572" y="1092" class="tiny">Answer evidence and signed scores</text>
+
+          <path d="M 880 360 H 940 V 925 H 265 V 970" class="line"/>
+          <path d="M 880 430 H 960 V 945 H 725 V 970" class="line"/>
+          <text x="24" y="1165" class="flow-label">The public API is unauthenticated. No end-user identity provider is configured.</text>
+        </svg>
+        <figcaption>
+          Resources are in <code>semantic-audience-dashboard-full-stack</code> in East US 2. Solid arrows show request and telemetry flows; dashed arrows show managed-identity assignment and App Service diagnostics. The managed identity is for backend-to-model access, not user sign-in.
+        </figcaption>
+      </figure>
+
+      <div class="legend" aria-label="Diagram legend">
+        <span><i class="solid-key" aria-hidden="true"></i>Request or data flow</span>
+        <span><i class="dashed-key" aria-hidden="true"></i>Identity assignment or diagnostics</span>
+      </div>
+    </main>
+  </body>
+</html>
