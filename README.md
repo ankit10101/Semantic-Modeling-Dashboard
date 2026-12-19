@@ -4,7 +4,7 @@ An interactive Next.js and FastAPI stakeholder dashboard that transforms questio
 
 ## Demo Video
 
-**[Watch the Solution Demo Video (3m 52s, 1080p MP4)](docs/assets/Semantic_Audience_Model_Demo.mp4)**
+https://github.com/user-attachments/assets/e6cc12fe-60da-43f1-b9e5-3dd975ff3be3
 
 > Covers sign-in, the four-column zero-PII CSV input gate, live scoring of the retail sample dataset, the FastAPI Swagger UI, attribute taxonomy discovery, Decision-1 Choice evaluations, score mapping, and all six dashboard views (Overview, QA Scoring heatmap, Scoring explorer, Audience rules, Attribute dictionary, and Methodology).
 
