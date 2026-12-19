@@ -191,21 +191,21 @@ This deliberately runs Next's JavaScript entry point directly instead of relying
 
 ## 6. Package and deploy the FastAPI backend
 
-The backend reads `backend/main.py` and the JSON defaults under `lib/`. App Service's Linux build automation installs packages from a **root-level** `requirements.txt`, so copy `backend/requirements.txt` to the root of the API package. Do not include `backend/.env`; Azure app settings are configured by Bicep.
+The backend reads the `backend/` package and the JSON defaults under `lib/data/`. App Service's Linux build automation installs packages from a **root-level** `requirements.txt`, so copy `backend/requirements.txt` to the root of the API package. Do not include `backend/.env`; Azure app settings are configured by Bicep.
 
 ```bash
 API_PACKAGE="$PACKAGE_WORK/api"
 API_ZIP="$PACKAGE_WORK/api.zip"
 mkdir -p "$API_PACKAGE/backend" "$API_PACKAGE/lib"
-cp backend/main.py "$API_PACKAGE/backend/main.py"
+cp backend/*.py "$API_PACKAGE/backend/"
 cp backend/requirements.txt "$API_PACKAGE/requirements.txt"
-cp lib/*.json "$API_PACKAGE/lib/"
+cp lib/data/*.json "$API_PACKAGE/lib/data/"
 (cd "$API_PACKAGE" && zip -qr "$API_ZIP" .)
 
 unzip -l "$API_ZIP"
 ```
 
-Confirm the listing has `requirements.txt`, `backend/main.py`, and `lib/*.json` at the ZIP root.
+Confirm the listing has `requirements.txt`, `backend/*.py`, and `lib/data/*.json` at the ZIP root.
 
 Deploy the API and allow the remote dependency installation to finish:
 

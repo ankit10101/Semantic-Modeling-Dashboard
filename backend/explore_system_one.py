@@ -30,8 +30,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--csv",
         type=Path,
-        default=ROOT / "question_answer_input.csv",
-        help="Input CSV (default: question_answer_input.csv in the project root).",
+        default=ROOT / "public" / "question_answer_input.csv",
+        help="Input CSV (default: public/question_answer_input.csv).",
     )
     parser.add_argument(
         "--limit",
@@ -41,8 +41,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output",
         type=Path,
-        default=ROOT / "backend" / "system_one_exploration_output.json",
-        help="JSON output file (default: backend/system_one_exploration_output.json).",
+        default=ROOT / "data" / "examples" / "system_one_exploration_output.json",
+        help="JSON output file (default: data/examples/system_one_exploration_output.json).",
     )
     return parser.parse_args()
 

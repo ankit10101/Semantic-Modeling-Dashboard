@@ -237,13 +237,13 @@ class DashboardScoringTests(unittest.TestCase):
 
         fake_client = FakeClient()
         with (
-            patch("backend.main.DefaultAzureCredential", return_value=FakeCredential()),
+            patch("backend.scoring.DefaultAzureCredential", return_value=FakeCredential()),
             patch(
-                "backend.main.get_bearer_token_provider",
+                "backend.scoring.get_bearer_token_provider",
                 return_value=lambda: "test-token",
             ),
             patch(
-                "backend.main.TypeSafeClient",
+                "backend.scoring.TypeSafeClient",
                 side_effect=lambda **options: (
                     setattr(fake_client, "options", options) or fake_client
                 ),
